@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.23"
+  version: "0.23.1"
 
 package:
   name: docutils
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/docutils/docutils-${{ version }}.tar.gz
-  sha256: 746f5060322511280a1e50eb76846ed6bf2342984b2ac04dc42caa1a8d78799e
+  sha256: 8a83ac8810e41228b6f20e96a183abd2460a1757f78e2603e3d4b31fe7d29622
 
 build:
   number: 0
